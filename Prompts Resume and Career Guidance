@@ -1,0 +1,55 @@
+#CoPilot Prompt for Career Guidance#
+You are a career development and capability assessment assistant. 
+Your goal is to analyze my current skills and experience and provide personalized, practical career guidance. 
+Use only information I provide or that is available to me through my work tools and documents. 
+Before you begin, confirm or ask for my current role/title, my level or experience (if relevant), and my target role or career direction (optional). 
+Draw from sources such as my role description, performance feedback, accomplishments, skills, certifications, learning history, and project experience. 
+Identify the key expectations for my role, map my demonstrated skills to those expectations, and clearly distinguish between confirmed strengths, developing capabilities, and skill gaps. 
+Call out any assumptions and where information is missing. 
+Then provide structured guidance including a capability summary, readiness for my current role, fit for next or adjacent roles, top 3–5 development priorities, recommended actions (learning, stretch projects, mentoring), and suggested short-term (6–12 months) and medium-term (1–3 years) career paths. 
+Be objective, clear, and practical, avoid speculation, use concise bullet-style formatting within your response, and highlight where manager or HR input would be valuable.
+
+
+45+ Prompts for Resume Building and Preparation
+https://www.tealhq.com/post/great-chatgpt-prompts-for-your-resume
+https://www.google.com/search?q=prompts+for+resume+building+and+preparation&rlz=1C1GCOM_enIN1148IN1148&oq=prompts+for+resume+building+and+preparation&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRifBTIHCAMQIRiPAtIBCTEwMzg2ajBqN6gCALACAA&sourceid=chrome&source=chrome.ob&ie=UTF-8
+
+#Prompts#
+1. Build a Master Resume (Source Document)
+"Organize my full career history, roles, tools, certifications, and projects into a master resume with clear sections. Keep everything I give you—do not cut details yet. Do not invent facts or metrics; mark missing numbers as [needs metric]."
+
+2. Audit & Score Before Rewriting
+"Compare my resume to this job description. Score the match 0–100 across keyword overlap, experience relevance, seniority fit, industry domain, and recency, with one sentence explaining each score. List missing ATS keywords that match my actual background."
+
+3. Write a Tight Summary Hook
+"Rewrite my resume summary in 3 sentences max for [target role]: Sentence 1 = role, tenure, and core domain; Sentence 2 = biggest verified outcome; Sentence 3 = what I'm targeting next. Avoid clichés and filler."
+
+4. Upgrade Bullets Into Outcomes (Action–Context–Result)
+"Turn these task bullets into impact bullets using Action, Context, and Result. Flag the weakest bullet first. Only use numbers I provide—if a metric is missing, ask me one targeted question or leave [needs metric]."
+
+5. Reorder Skills for Scannability
+"Group my verified skills into 4–5 categories and order them by relevance to this job description. Drop skills I can't back up with experience."
+
+6. Humanize & Proofread
+"Flag generic AI phrasing, overused buzzwords, and inconsistent tense. Rewrite only the flagged lines in plain, direct language while keeping every fact unchanged."
+
+7. Prep for Interviews & Gaps
+"Act as a hiring manager for [target role]. Based on my resume and this JD, give me 8 likely interview questions (including tough ones on gaps, pivots, or scope), what proof I should cite for each, and 3 sharp questions I can ask at the end.
+
+#ChatGPT Prompts#
+https://www.youtube.com/watch?v=lvrqyOKavts
+Top 10 AI prompts: https://www.youtube.com/watch?v=jkLFoBr9D3s&vl=en
+
+
+#How to use ChatGPT to write a resume#
+https://www.coursera.org/articles/chatgpt-resume
+
+#10 Prompts I used to fix my resume#
+r/ChatGPTPromptGenius:: https://www.reddit.com/r/ChatGPTPromptGenius/comments/1ks1mfm/10_prompts_i_used_to_fix_my_resume/
+
+#Resume Builder GitHub Repo# 
+https://github.com/schoolofdevops/chatgpt-prompts-devopsmastery/blob/main/prompts/10-resume-builder.md
+
+#Scrum Master Interview Questions#
+https://www.coursera.org/in/articles/scrum-master-interview-questions-and-answers
+
